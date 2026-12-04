@@ -6,7 +6,7 @@ import java.util.Optional;
 
 public class StudentService {
 
-    public static final int PASS_MARK = 40;
+    public static final int PASS_MARK = 30;
 
     private final List<Student> students = new ArrayList<>();
 
